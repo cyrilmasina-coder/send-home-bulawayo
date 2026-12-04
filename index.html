@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Send Home Bulawayo: groceries for family, delivered</title>
+<meta name="description" content="Buy groceries, hampers and meals from the UK or South Africa for family in Bulawayo. Till receipt with every order.">
+<meta name="theme-color" content="#0f5132">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<div id="demoBar" class="demobar" hidden>DEMO MODE · data stays in this browser · test payments only, no money taken</div>
+<header class="top"><a href="#/" class="brand"><img src="icons/icon.svg" alt="" width="28" height="28"> Send Home <span>Bulawayo</span></a>
+  <a href="#/about" class="toplink">About</a></header>
+<main id="view" aria-live="polite"><p class="muted">Loading…</p></main>
+<nav class="bnav" aria-label="Main">
+  <a href="#/" data-r="shop"><span>🛒</span>Shop</a>
+  <a href="#/food" data-r="food"><span>🍽️</span>Food</a>
+  <a href="#/basket" data-r="basket"><span>🧺</span>Basket<b id="badge" hidden>0</b></a>
+  <a href="#/orders" data-r="orders"><span>📦</span>Orders</a>
+  <a href="#/account" data-r="account"><span>👤</span>Account</a>
+  <a href="#/ops" data-r="ops" id="opsLink" hidden><span>🛠️</span>Ops</a>
+</nav>
+<div id="toast" class="toast" role="status"></div>
+<noscript>This app needs JavaScript.</noscript>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
